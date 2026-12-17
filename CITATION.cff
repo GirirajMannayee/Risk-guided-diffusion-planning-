@@ -1,0 +1,10 @@
+cff-version: 1.2.0
+message: "Please cite the article and this repository if you use the code or the data."
+title: "RG-DDPM: code and data for risk-guided diffusion planning of a six-axis manipulator among moving obstacles"
+type: software
+version: 1.0.0
+license: MIT
+authors:  # TO COMPLETE: replace with the author list of the article
+  - family-names: "Family name"
+    given-names: "Given name"
+    affiliation: "Affiliation"

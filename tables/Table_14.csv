@@ -1,0 +1,8 @@
+﻿Execution scheme,Success (%),Collision (%),No initial plan (%),Stopped or goal missed (%),Median clearance (mm)
+"CHOMP, single plan",68.8,14.9,16.3,0.0,55.9
+"CHOMP, replanned",78.7,2.1,16.3,2.9,59.7
+"CHOMP-MS+R, single plan",87.8,6.3,5.8,0.0,59.5
+"CHOMP-MS+R, replanned",92.4,0.9,5.8,0.8,64.3
+"MPC, every 0.25 s",83.3,10.7,0.0,6.0,62.7
+"RG-DDPM, single plan",88.7,5.3,6.1,0.0,63.4
+"RG-DDPM, replanned",91.9,0.9,6.1,1.1,67.4

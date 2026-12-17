@@ -1,0 +1,11 @@
+﻿Variant,Success (%),Collision (%),No plan (%),Success difference (pp),Adjusted p
+Complete method,88.7,5.3,6.1,–,–
+No risk ranking,86.3,7.7,6.1,2.4 (1.2 to 3.7),< 0.001
+No uncertainty margin,87.8,6.1,6.2,0.9 (−0.1 to 1.9),0.269
+No guidance,88.3,5.4,6.3,0.4 (−0.3 to 1.2),0.383
+No refinement,87.0,5.2,7.8,1.7 (0.5 to 2.8),0.033
+"No guidance, no refinement",80.8,5.8,13.3,7.8 (6.1 to 9.6),< 0.001
+Single candidate,74.3,8.3,17.4,14.3 (12.1 to 16.5),< 0.001
+No feasibility filter,86.3,13.8,0.0,2.4 (0.2 to 4.7),0.183
+No forecast in conditioning,86.8,7.0,6.3,1.9 (−0.5 to 4.3),0.269
+"No forecast, no risk ranking",56.8,37.0,6.3,31.9 (28.7 to 35.0),< 0.001

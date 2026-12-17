@@ -1,0 +1,6 @@
+﻿Estimate,Fitted on validation data,Mean predicted risk (%),Brier score,Expected calibration error,AUC (95% interval)
+Constant base rate,Yes,3.9,0.0531,0.017,0.50
+"Smallest standardised clearance, Gaussian",No,18.8,0.0819,0.134,0.60 (0.53–0.67)
+Normalised index R,Yes,3.9,0.0527,0.028,0.64 (0.57–0.72)
+"Sampled manoeuvres, raw share",No,17.9,0.0725,0.123,0.71 (0.64–0.77)
+"Sampled manoeuvres, calibrated",Yes,4.0,0.0518,0.024,0.71 (0.64–0.77)

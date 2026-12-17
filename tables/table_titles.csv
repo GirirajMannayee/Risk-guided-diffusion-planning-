@@ -1,0 +1,17 @@
+table,title
+1,Comparison of representative planning studies with the present work
+2,Kinematic parameters and joint limits of the six-axis arm
+3,"Scenario factors for training, testing and stress testing"
+4,Settings of the proposed planner and basis for their selection
+5,Planners included in the benchmark
+6,"Forecast error on 6,000 independent obstacle tracks"
+7,"Performance of all planners on 1,200 test scenarios"
+8,Paired comparison of RG-DDPM with each comparator
+9,Trajectory quality of successful motions
+10,"Ablation study on 1,200 test scenarios"
+11,Success rate by scenario factor
+12,Success and collision rates under stress conditions
+13,Quality of collision-risk estimates for released plans
+14,Effect of receding-horizon execution
+15,Computation time per planning call
+16,Numerical check of exported robot programs

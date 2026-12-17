@@ -1,0 +1,9 @@
+﻿Factor,Symbol,Training and test distribution,Unit,Stress value,Purpose of the stress test
+Moving obstacles,no,"1, 2, 3, 4 with probability 0.2, 0.3, 0.3, 0.2",–,6,Density beyond training
+Obstacle speed,v,"Uniform, 0.05–0.60",m/s,0.60–0.90,Faster motion
+Motion pattern,–,"Straight 0.50, weave 0.25, turn 0.25",–,Reversal,Unknown manoeuvre
+Position noise,σz,"Uniform, 2–30",mm,30–60,Poor sensing
+Observation window,–,21 samples over 1 s,–,Newest 0.5 s missing,Occlusion
+Sensor latency,–,0,s,"0.2, not compensated",Delayed perception
+Static posts,ns,0–4 with equal probability,–,Unchanged,Clutter analysed in Section 6.7
+Obstacle radius,ρ,"Uniform, 40–90",mm,Unchanged,–

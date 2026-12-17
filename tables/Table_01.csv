@@ -1,0 +1,10 @@
+﻿Study,Planning principle,Moving obstacles,Forecast uncertainty,Platform,Relation to this study
+Karaman and Frazzoli [12],Asymptotically optimal sampling,Not addressed,Not addressed,General configuration spaces,Extended here to space–time search
+Zucker et al. [18],Covariant trajectory optimisation,Not addressed,Not addressed,Manipulators and legged robots,Provides the metric for guidance and refinement
+Covic et al. [30],Tree search with real-time scheduling,Replanning during motion,Bounded through obstacle distance,Manipulators,No learned trajectory prior
+Zhu and Alonso-Mora [43],Predictive control,Predicted positions,Gaussian chance constraints,Aerial vehicles,"Single local solution, no articulated arm"
+Mohamed et al. [44],Sampling-based predictive control,Predicted positions,Unscented chance constraints,Ground vehicles,Short-horizon control instead of full transfer
+Lindemann et al. [45],Predictive control,Learned trajectory predictor,Conformal regions,Mobile robots,"Distribution-free bounds, no generative prior"
+Qureshi et al. [48],Neural path generation,Not addressed,Not addressed,Point robots and manipulators,Geometric path without time index
+Carvalho et al. [8],Diffusion over B-spline parameters,"Not the focus, static scenes",Not addressed,Seven-axis manipulator,"Closest predecessor, guided by collision cost"
+Present study,Diffusion with risk guidance and hard filter,Forecast at each control point,Adaptive margin and sampled manoeuvres,Six-axis manipulator,Calibrated risk and paired benchmark

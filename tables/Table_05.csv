@@ -1,0 +1,8 @@
+﻿Planner,Principle,Candidates,Budget per call,New measurements during motion,Selection of the result
+ST-RRT*,Tree search in joint space and time,1,"3,000 samples, 150 shortcuts",No,Shortest joint path
+CHOMP,Covariant gradient descent,1,Up to 100 iterations,No,Filter only
+CHOMP-MS,CHOMP from random initial motions,32,Up to 80 iterations each,No,"Filter, clearance, length, smoothness"
+CHOMP-MS+R,CHOMP-MS with proposed ranking,32,Up to 80 iterations each,No,Filter and proposed ranking
+MPC,Gradient-based predictive control,1,"60 iterations, horizon 1.25 s",Every 0.25 s,Lowest cost
+DDPM,Learned prior without guidance,32,5 sampling steps,No,"Filter, clearance, length, smoothness"
+RG-DDPM,Proposed method,32,"5 sampling steps, 10 iterations",No (Section 6.10: every 0.5 s),Filter and proposed ranking

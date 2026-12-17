@@ -1,0 +1,25 @@
+motion,horizon_s,coverage_percent
+constant velocity,0.25,99.2901
+constant velocity,0.5,99.8362
+constant velocity,1,99.9782
+constant velocity,1.5,100
+constant velocity,2,100
+constant velocity,2.5,100
+constant velocity,3,100
+constant velocity,4,100
+weave,0.25,90.9398
+weave,0.5,88.6184
+weave,1,86.252
+weave,1.5,86.838
+weave,2,89.1368
+weave,2.5,92.5175
+weave,3,95.7854
+weave,4,98.1068
+turn,0.25,99.1604
+turn,0.5,99.5916
+turn,1,95.7341
+turn,1.5,90.9916
+turn,2,87.1341
+turn,2.5,84.0708
+turn,3,81.189
+turn,4,76.265

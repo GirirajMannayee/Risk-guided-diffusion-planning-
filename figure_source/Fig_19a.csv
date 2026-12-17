@@ -1,0 +1,13 @@
+risk,trials,collisions,predicted_percent,observed_percent,lower,upper
+"Sampled share, uncalibrated",180,2,2.86241,1.11111,0.134845,3.95588
+"Sampled share, uncalibrated",187,2,8.2261,1.06952,0.129787,3.80987
+"Sampled share, uncalibrated",187,7,13.4755,3.74332,1.51803,7.5603
+"Sampled share, uncalibrated",190,13,18.8405,6.84211,3.69317,11.416
+"Sampled share, uncalibrated",187,13,25.094,6.95187,3.75326,11.5945
+"Sampled share, uncalibrated",196,26,37.2768,13.2653,8.85171,18.8298
+Calibrated probability,180,2,2.02569,1.11111,0.134845,3.95588
+Calibrated probability,187,2,2.48584,1.06952,0.129787,3.80987
+Calibrated probability,187,7,3.03607,3.74332,1.51803,7.5603
+Calibrated probability,190,13,3.71988,6.84211,3.69317,11.416
+Calibrated probability,187,13,4.70831,6.95187,3.75326,11.5945
+Calibrated probability,196,26,7.57996,13.2653,8.85171,18.8298

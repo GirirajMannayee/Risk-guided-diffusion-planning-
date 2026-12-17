@@ -1,0 +1,16 @@
+planner,cause,failures
+CHOMP-MS+R,Manoeuvring obstacle scene,75
+CHOMP-MS+R,Straight-motion scene,1
+CHOMP-MS+R,Fixture contact,0
+CHOMP-MS+R,No feasible candidate,70
+CHOMP-MS+R,Goal not reached,0
+MPC,Manoeuvring obstacle scene,43
+MPC,Straight-motion scene,1
+MPC,Fixture contact,84
+MPC,No feasible candidate,0
+MPC,Goal not reached,72
+RG-DDPM,Manoeuvring obstacle scene,62
+RG-DDPM,Straight-motion scene,1
+RG-DDPM,Fixture contact,0
+RG-DDPM,No feasible candidate,73
+RG-DDPM,Goal not reached,0

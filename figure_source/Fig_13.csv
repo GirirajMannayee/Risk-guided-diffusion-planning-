@@ -1,0 +1,25 @@
+initialisation,refinement_iterations,feasible_percent,lower,upper
+Random restarts,0,10.0938,9.07812,11.2033
+Random restarts,5,46.7969,44.1715,49.4297
+Random restarts,10,62.3828,59.7188,65.0314
+Random restarts,20,70.8984,68.2719,73.4768
+Random restarts,40,74.6016,72.0074,77.1797
+Random restarts,80,76.3203,73.6559,78.8439
+Random restarts,160,77,74.2965,79.602
+Random restarts,300,77.5547,74.8045,80.2344
+Diffusion prior,0,30.0156,27.8516,32.1805
+Diffusion prior,5,73.8047,70.8592,76.6094
+Diffusion prior,10,80.7734,77.9922,83.3754
+Diffusion prior,20,84.1641,81.5389,86.6486
+Diffusion prior,40,86.0703,83.5855,88.4766
+Diffusion prior,80,86.5391,84.0232,88.9766
+Diffusion prior,160,86.1328,83.484,88.6807
+Diffusion prior,300,86.0859,83.3438,88.7188
+Risk-guided diffusion,0,69.0469,65.9842,71.9533
+Risk-guided diffusion,5,80.25,77.3666,82.9459
+Risk-guided diffusion,10,83.1562,80.3826,85.7504
+Risk-guided diffusion,20,85.3516,82.6172,87.891
+Risk-guided diffusion,40,86.5391,83.8516,88.9455
+Risk-guided diffusion,80,86.7578,84.1949,89.1877
+Risk-guided diffusion,160,86.0547,83.2652,88.5471
+Risk-guided diffusion,300,86.125,83.2811,88.7111

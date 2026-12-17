@@ -1,0 +1,11 @@
+variant,success_percent,collision_percent
+Full,88.6667,5.25
+Static snapshot,86.75,7
+No guidance,88.25,5.41667
+No refinement,87,5.16667
+"No guidance, no refinement",80.8333,5.83333
+No uncertainty margin,87.75,6.08333
+No risk ranking,86.25,7.66667
+No feasibility filter,86.25,13.75
+Single candidate,74.3333,8.25
+"Static, no risk ranking",56.75,37

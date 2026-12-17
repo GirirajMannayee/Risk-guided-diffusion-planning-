@@ -1,0 +1,9 @@
+checks_per_trajectory,collisions_at_1025_checks,missed,missed_percent
+9,63,16,25.3968
+17,63,7,11.1111
+33,63,1,1.5873
+65,63,0,0
+129,63,0,0
+257,63,0,0
+513,63,0,0
+1025,63,0,0

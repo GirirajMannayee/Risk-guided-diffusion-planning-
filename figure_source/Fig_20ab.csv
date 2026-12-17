@@ -1,0 +1,8 @@
+planner,execution,success_percent,collision_percent
+CHOMP,single plan,68.75,14.9167
+CHOMP,replanned,78.6667,2.08333
+CHOMP-MS+R,single plan,87.8333,6.33333
+CHOMP-MS+R,replanned,92.4167,0.916667
+RG-DDPM,single plan,88.6667,5.25
+RG-DDPM,replanned,91.9167,0.916667
+MPC,closed loop,83.3333,10.6667
